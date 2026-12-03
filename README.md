@@ -1,26 +1,22 @@
+
 # 👋 Hi, I'm Arpita Ghetiya
 
-### B.Tech CSE Student | Java Backend Developer | AI/ML Enthusiast
+### B.Tech CSE Student | Aspiring Backend Developer | Exploring AI/ML
 
-I'm a 3rd-year B.Tech Computer Science student focused on **Backend Development, AI/ML, and problem solving**.
+I'm a Computer Science student interested in building practical software applications, developing backend systems, solving problems with Java, and exploring AI/ML.
 
-I enjoy building practical applications, designing APIs, working with databases, and exploring how AI can be integrated into real-world software.
-
-> **Currently focused on:** Java + Spring Boot + SQL + DSA + AI/ML
+I enjoy learning new technologies, working on real-world projects, and turning ideas into working applications.
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 3rd-year **B.Tech Computer Science & Engineering** student
-- 💻 Building backend applications with **Java & Spring Boot**
-- 🤖 Exploring **AI/ML and applied AI**
-- 🧠 Practicing **Data Structures & Algorithms in Java**
-- 🗄️ Working with **SQL, MySQL and MongoDB**
-- ☁️ Learning **Cloud Computing and deployment**
-- ⚡ Interested in **Backend Engineering, AI Applications and scalable systems**
-- 🏆 Participated in hackathons and built projects under time constraints
-- 🤝 Open to collaborating on **backend, AI and hackathon projects**
+- 💻 Learning Java, OOP and Data Structures & Algorithms
+- 🔧 Exploring backend development, REST APIs and Spring Boot
+- 🗄️ Working with SQL, PostgreSQL and databases
+- 🤖 Building projects involving Machine Learning and AI
+- 🏆 Ranked 9th out of 360 teams at PromptWars, DSU
+- 🤝 Open to collaborating on interesting software and AI projects
 
 ---
 
@@ -31,104 +27,76 @@ I enjoy building practical applications, designing APIs, working with databases,
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+### Backend & Databases
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 
-### Tools & Platforms
+### AI/ML & Tools
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
 
-## 💻 What I'm Working On
+## 💻 Featured Projects
 
-🔹 **Java Backend Development**
-- REST APIs
-- Spring Boot
-- Database design
-- Authentication & authorization
-- Backend architecture
+### 🚚 DeliverIQ – Food Delivery Time Prediction
 
-🔹 **AI/ML**
-- Machine learning fundamentals
-- Applied AI projects
-- AI-powered applications
-- Python for ML
+A machine learning application that predicts food delivery time using weather, traffic and distance features.
 
-🔹 **Problem Solving**
-- Data Structures & Algorithms
-- Java problem solving
-- Consistent practice with the Striver A2Z DSA roadmap
+- Achieved **3.15 minutes MAE** and **0.82 R²** using Random Forest.
+- Built with FastAPI, React and PostgreSQL.
+- Includes prediction APIs, order tracking and an admin dashboard.
 
-🔹 **Cloud**
-- Cloud fundamentals
-- Deployment
-- Learning AWS/GCP
+🔗 [Live Demo](https://deliveriq-seven.vercel.app) | [GitHub](https://github.com/arpitaghetiya)
 
----
+### 🍱 FoodRescue – Food Donation Platform
 
-## 🚀 Projects
+A platform connecting food donors with NGOs to support food redistribution.
 
-### 🧠 PlacementOS
-An AI-assisted placement preparation platform designed to organize DSA practice, learning tracks, notes and preparation progress in one place.
+- Implemented donor, NGO and admin roles.
+- Built REST APIs with JWT authentication and PostgreSQL.
+- Working with React, TypeScript, Express.js and Prisma.
 
-**Tech:** React, Vite, JavaScript, AI tools
+🔗 [Live Demo](https://food-rescue-client.vercel.app) | [GitHub](https://github.com/arpitaghetiya/FoodRescue)
+
+### 🚦 WaitWise – Smart Transport Assistant
+
+A smart transport application that helps users make boarding decisions using crowd, timing and comfort scores.
+
+- Developed an Express.js API with input validation and Jest tests.
+- Recognized with **9th rank among 360 teams** at PromptWars, DSU.
+
+🔗 [Live Demo](https://waitwise-5l98.vercel.app) | [GitHub](https://github.com/arpitaghetiya/waitwise)
 
 ---
 
-### 🚦 WaitWise
-A smart mobility system designed to help users make better wait-or-go decisions for public transportation.
+## 🏆 Achievements
 
-**Focus:** Real-time decision making, user experience and smart mobility.
-
----
-
-### 🏠 Home Guardian AI
-An AI-powered smart home safety project developed for a hackathon.
-
-**Focus:** AI integration, automation and real-world safety applications.
+- 🥇 9th Rank – PromptWars AI Hackathon, DSU
+- 💻 Participated in Code Clash, AgentForge 2026 and RIFT '26
+- 🎓 Java Programming Fundamentals – Infosys Springboard
+- 🌐 University Delegate – Indiaspora Global AI Summit 2026
 
 ---
-
-### 💰 Money Muling Detection Engine
-A hackathon project focused on identifying suspicious financial transaction patterns.
-
-**Focus:** Data analysis, fraud detection and intelligent decision making.
-
----
-
-## 🏆 Achievements & Hackathons
-
-- 🥇 **PromptWars X, DSU** — Ranked **9th out of 360 participants**
-- 🏆 Participated in multiple university and external hackathons
-- 💻 Built and deployed projects using modern development tools
-- 🔥 Actively practicing DSA and maintaining consistent GitHub activity
-
----
-
 
 ## 📈 GitHub Stats
 
@@ -150,7 +118,6 @@ A hackathon project focused on identifying suspicious financial transaction patt
 
 </div>
 
-
 ---
 
 ## 🌐 Connect With Me
@@ -165,20 +132,16 @@ A hackathon project focused on identifying suspicious financial transaction patt
 <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
+<a href="https://github.com/arpitaghetiya">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
-## 💭 Currently Learning
+<div align="center">
 
-```text
-Java + Spring Boot
-       ↓
-REST APIs + SQL
-       ↓
-Backend Architecture
-       ↓
-AI/ML Integration
-       ↓
-Cloud Deployment
+*Learning, building and improving every day.*
+
+</div>
