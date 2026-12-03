@@ -87,6 +87,18 @@ A smart transport application that helps users make boarding decisions using cro
 
 🔗 [Live Demo](https://waitwise-5l98.vercel.app) | [GitHub](https://github.com/arpitaghetiya/waitwise)
 
+
+### 🔬 Science Bots – Autonomous AI Research Team
+
+A multi-agent AI research platform developed for **AgentForge 2026 (IEEE CS, DSU)** that automates scholarly research, evidence analysis and research paper generation.
+
+- Built a multi-agent workflow with specialized Researcher, Analyzer, Writer and Reviewer agents.
+- Integrated Google Gemini, OpenAlex and Crossref for AI-powered research and scholarly literature retrieval.
+- Implemented evidence-based claim verification, including insufficient or inconclusive evidence.
+- Built using React, TypeScript, Node.js and Express.
+
+🔗 [Live Demo](https://effortless-duckanoo-f35f47.netlify.app/) | [GitHub](https://github.com/HackathonDuo-Nexora/Science-Bots)
+
 ---
 
 ## 🏆 Achievements
