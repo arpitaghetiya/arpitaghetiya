@@ -65,7 +65,7 @@ A machine learning application that predicts food delivery time using weather, t
 - Built with FastAPI, React and PostgreSQL.
 - Includes prediction APIs, order tracking and an admin dashboard.
 
-🔗 [Live Demo](https://deliveriq-seven.vercel.app) | [GitHub](https://github.com/arpitaghetiya)
+🔗 [Live Demo](https://deliveriq-seven.vercel.app) | [GitHub](https://github.com/arpitaghetiya/DeliverIQ)
 
 ### 🍱 FoodRescue – Food Donation Platform
 
