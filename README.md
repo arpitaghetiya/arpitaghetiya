@@ -1,4 +1,3 @@
-
 # 👋 Hi, I'm Arpita Ghetiya
 
 ### B.Tech CSE Student | Aspiring Backend Developer | Exploring AI/ML
@@ -114,9 +113,9 @@ A multi-agent AI research platform developed for **AgentForge 2026 (IEEE CS, DSU
 
 <div align="center">
 
-<img src="https://github-readme-stats.shion.dev/api?username=arpitaghetiya&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=arpitaghetiya&theme=dark&hide_border=true&count_private=true" height="165"/>
 
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=arpitaghetiya&theme=dark&hide_border=true&layout=compact&langs_count=8" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arpitaghetiya&theme=dark&hide_border=true&layout=compact&langs_count=8" height="165"/>
 
 </div>
 
@@ -126,7 +125,7 @@ A multi-agent AI research platform developed for **AgentForge 2026 (IEEE CS, DSU
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=arpitaghetiya&theme=dark&hide_border=true&timezone=Asia%2FKolkata&mode=daily"/>
+<img src="https://streak-stats.demolab.com/?user=arpitaghetiya&theme=dark&hide_border=true&timezone=Asia%2FKolkata&mode=daily&v=4"/>
 
 </div>
 
