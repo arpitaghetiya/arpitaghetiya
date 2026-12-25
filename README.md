@@ -125,7 +125,7 @@ A multi-agent AI research platform developed for **AgentForge 2026 (IEEE CS, DSU
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=arpitaghetiya&theme=dark&hide_border=true&timezone=Asia%2FKolkata&mode=daily&v=4"/>
+<img src="https://streak-stats.demolab.com/?user=arpitaghetiya&theme=dark&hide_border=true&timezone=Asia%2FKolkata&mode=daily&v=5"/>
 
 </div>
 
